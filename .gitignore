@@ -1,0 +1,48 @@
+# === Python ===
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.ipynb_checkpoints/
+
+# === Environment (QUAN TRỌNG: Chặn các file nặng gây lỗi Push) ===
+venv/
+.venv/
+env/
+bin/
+Lib/
+Scripts/
+include/
+share/
+
+# === Configuration & Secrets (Bảo mật) ===
+.env
+.env.local
+.flaskenv
+
+# === IDEs (Cấu hình riêng của trình soạn thảo) ===
+.vscode/
+.idea/
+.omx/
+*.swp
+*.swo
+
+# === OS (File rác hệ điều hành) ===
+.DS_Store
+Thumbs.db
+
+# === Lab 7 Specific (File nháp và bài giải) ===
+src_w_solution/
+run_benchmark.py
+run_benchmark_real_docs.py
+test_real_docs.py
+test_chunking_strategies.py
+test_preprocessing.py
+scratch_test.py
+*.log
+
+# === Data & Databases (Tùy chọn) ===
+# Nếu bạn lưu database local của ChromaDB, hãy chặn nó để tránh nặng máy
+chroma_db/
+*.db
